@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Paper CR | Proveedores de higiene</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Paper CR - Proveedores de productos de papel y limpieza para empresas, hoteles, clínicas, bares y comercios.">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #0a2540;
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        h1, h2 {
+            margin-bottom: 15px;
+        }
+        .servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .cta {
+            background-color: #0a2540;
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .cta a {
+            background: #25d366;
+            color: #fff;
+            padding: 15px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 15px;
+        }
+        footer {
+            background: #111;
+            color: #ccc;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Paper CR</h1>
+    <p>Proveedores de productos de papel y limpieza para empresas</p>
+</header>
+
+<section>
+    <h2>Quiénes somos</h2>
+    <p>
+        En <strong>Paper CR</strong> nos especializamos en el abastecimiento de productos de higiene y limpieza,
+        ofreciendo calidad, precio competitivo y entregas confiables.
+        Trabajamos con empresas, hoteles, clínicas, bares, restaurantes y comercios en general.
+    </p>
+</section>
+
+<section>
+    <h2>Nuestros productos</h2>
+    <div class="servicios">
+        <div class="card">
+            <h3>Productos de papel</h3>
+            <p>Papel higiénico, rollos industriales, toallas de papel, servilletas y más.</p>
+        </div>
+        <div class="card">
+            <h3>Productos de limpieza</h3>
+            <p>Línea completa de químicos de limpieza profesional.</p>
+        </div>
+        <div class="card">
+            <h3>Atención a empresas</h3>
+            <p>Soluciones a medida para hoteles, clínicas, casinos, petroleras y comercios.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>¿Por qué elegirnos?</h2>
+    <ul>
+        <li>✔ Productos de calidad comprobada</li>
+        <li>✔ Precios competitivos</li>
+        <li>✔ Entrega rápida y confiable</li>
+        <li>✔ Atención personalizada</li>
+    </ul>
+</section>
+
+<div class="cta">
+    <h2>Contactanos</h2>
+    <p>Pedí tu cotización y empezá a trabajar con un proveedor confiable.</p>
+    <a href="https://wa.me/549XXXXXXXXXX" target="_blank">
+        Hablar por WhatsApp
+    </a>
+</div>
+
+<footer>
+    © 2026 Paper CR · Todos los derechos reservados
+</footer>
+
+</body>
+</html>
